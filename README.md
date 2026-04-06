@@ -1,4 +1,4 @@
-# Minigui de Estudos Flask
+# Miniguia de Estudos Flask
 
 O presente repositório é destinado ao desafio da atividade do curso de Notebook LM da DIO, presente no bootcamp Primeiros Passos com Inteligência Artificial.
 
